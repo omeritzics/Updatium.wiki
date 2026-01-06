@@ -1,8 +1,3 @@
----
-title: UI Overview
-description: Overview of the Updatium UI
----
-
 # UI Overview
 
 The tab bar at the bottom of the screen is the main way to navigate around Updatium.
