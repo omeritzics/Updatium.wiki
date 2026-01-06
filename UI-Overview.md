@@ -1,5 +1,3 @@
-# UI Overview
-
 The tab bar at the bottom of the screen is the main way to navigate around Updatium.
 
 ## Apps Page
