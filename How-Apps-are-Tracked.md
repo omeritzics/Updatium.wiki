@@ -1,6 +1,6 @@
 ## Basics
 
-When you add an app URL to Updatium, you must pick an app [source](sources.md). Sources define how app info and APK files will be extracted from the URL you enter. Most of the time, Updatium will automatically select the appropriate source to use - when this is not possible, an "Override Source" dropdown will be presented.
+When adding an app URL to Updatium, you must pick an app [source](sources.md). Sources define how app info and APK files will be extracted from the URL you enter. Most of the time, Updatium will automatically select the appropriate source to use - when this is not possible, an "Override Source" dropdown will be presented.
 
 At minimum, an app source must provide the following data for its apps:
 
