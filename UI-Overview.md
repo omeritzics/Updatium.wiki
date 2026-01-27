@@ -2,7 +2,7 @@ The tab bar at the bottom of the screen is the main way to navigate around Updat
 
 ## Apps Page
 
-This is the main screen; it contains a list of apps being tracked by Updatium, and provides the basic info for each app.
+This is the main screen; it contains the apps that are being tracked by Updatium, and provides the basic info for each app. There are two view modes: list view and grid view.
 
 On this page, you can use the buttons at the bottom of the screen to perform various operations (like delete, update, tag, etc.) on multiple apps at once. You can do this after selecting one or more apps, either using a long-press to enter multi-select mode or using the "select all" button.
 
