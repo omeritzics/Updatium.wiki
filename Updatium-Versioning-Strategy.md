@@ -1,5 +1,3 @@
-# Updatium Versioning Strategy
-
 This page explains how the project manages its release cycles and the philosophy behind its development.
 
 ## Release Numbering: YY.M
