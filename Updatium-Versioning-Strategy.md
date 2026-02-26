@@ -5,6 +5,8 @@ Updatium follows a time-based versioning system to ensure clarity and predictabl
 * **YY:** Represents the last two digits of the year (e.g., **26** for 2026).
 * **M:** Represents the month of the release (1-12).
 
+A new version should release in every two months.
+
 ---
 
 ## Current Milestone: Qama
