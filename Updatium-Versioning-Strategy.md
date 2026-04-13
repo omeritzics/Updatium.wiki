@@ -7,8 +7,6 @@ Updatium follows a time-based versioning system to ensure clarity and predictabl
 
 A new version should release in every two months.
 
----
-
 ## Current Milestone: Qama
 **Updatium Qama** is the current stable branch of the project.
 
