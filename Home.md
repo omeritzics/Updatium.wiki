@@ -1,7 +1,5 @@
 # ![Updatium Icon](https://raw.githubusercontent.com/omeritzics/Updatium/main/assets/graphics/icon_small.png) Updatium Wiki
 
----
-
 Update your Android apps directly from the APK source.
 
 Updatium's core goal is to automate the process of downloading and installing Android app updates directly from their APK file source websites. This process needs automation since users may not be willing or able to rely on an app store to update a given app, but Android apps (unlike PC programs) usually assume they will be updated externally by an app store and therefore don't include a built-in self-update function.
