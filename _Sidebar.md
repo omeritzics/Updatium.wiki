@@ -1,1 +1,1 @@
-test
+[עברית](https://github.com/omeritzics/Updatium/wiki/%D7%94%D7%95%D7%95%D7%99%D7%A7%D7%99-%D7%A9%D7%9C-Updatium)
