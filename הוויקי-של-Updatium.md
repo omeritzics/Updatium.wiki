@@ -1,0 +1,1 @@
+An attempt to localize Updatium's Wiki
