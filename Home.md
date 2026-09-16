@@ -1,4 +1,4 @@
-# ![Updatium Icon](https://raw.githubusercontent.com/omeritzics/Updatium/main/assets/graphics/icon_small.png) Updatium Wiki
+# <img src="https://raw.githubusercontent.com/omeritzics/Updatium/main/assets/graphics/icon.svg" alt="Updatium Icon" height="84px" /> Updatium Wiki
 
 Update your Android apps directly from the APK source.
 
